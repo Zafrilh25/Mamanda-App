@@ -1,0 +1,5 @@
+{
+  "name": "Mamanda App - AI Fashion Catalog Generator",
+  "description": "An AI-powered web application for Indonesian MSMEs to transform simple product photos into professional fashion catalog visuals. Upload a photo, provide details, and generate 5 high-quality images with a consistent studio look.",
+  "requestFramePermissions": []
+}
